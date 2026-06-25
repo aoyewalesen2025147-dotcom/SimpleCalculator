@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Very Dark Royal Purple Background -->
+    <color name="bg_obsidian">#0E0A1A</color>
+
+    <!-- Medium Violet-Tinged Keypads -->
+    <color name="key_slate">#211B35</color>
+    <color name="key_scientific">#171226</color>
+
+    <!-- Vibrant Coral Red for high contrast buttons (Flipped!) -->
+    <color name="accent_amber">#FF6B6B</color>
+
+    <!-- Rich Deep Purple for Scientific text (Flipped!) -->
+    <color name="accent_teal">#311B92</color>
+
+    <!-- Warm-Toned Lavender/Muted Text Scales -->
+    <color name="text_muted">#7C758A</color>
+    <color name="text_light">#A9A2B5</color>
+</resources>
